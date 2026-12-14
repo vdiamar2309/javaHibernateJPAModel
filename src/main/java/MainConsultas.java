@@ -1,8 +1,10 @@
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.Persistence;
+import jakarta.persistence.TypedQuery;
 import model.Departamento;
 import model.Empleado;
+import java.util.List;
 
 public class MainConsultas {
     public static void main(String[] args) {
