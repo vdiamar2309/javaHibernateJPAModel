@@ -16,10 +16,10 @@
         <properties>
             <!-- 1. CONFIGURACIÓN JDBC (CONEXIÓN) -->
             <!-- Cambia 'mibd_ra3' por el nombre de tu base de datos creada en MySQL -->
-            <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/mibdavd_ra3?serverTimezone=UTC"/>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/mibd_ra3?serverTimezone=UTC"/>
             <property name="jakarta.persistence.jdbc.user" value="root"/>
             <!-- Pon aquí tu contraseña de MySQL, si no tienes, déjalo vacío -->
-            <property name="jakarta.persistence.jdbc.password" value=""/>
+            <property name="jakarta.persistence.jdbc.password" value="root"/>
             <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
 
             <!-- 2. CONFIGURACIÓN DE HIBERNATE -->
